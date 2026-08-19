@@ -1,0 +1,36 @@
+                               Print of Maximum Cardiovascular Rate between 2016 and 2018
+                                                       State = NC
+
+
+Year         Age_Group  Cardiovascular_Disease_Rate  Confidence_limit_Low  Confidence_limit_High
+----  ----------------  ---------------------------  --------------------  ---------------------
+2016  Ages 35-64 years                        181.4                 161.1                  208.7
+2017  Ages 35-64 years                        134.2                 122.6                  146.0
+2018  Ages 35-64 years                        205.9                 180.3                  231.5
+
+
+Original data from https://healthdata.gov/dataset/Cardiovascular-Disease-Death-Rates-Trends-and-Exce/au45-g5w7/about_data
+                               Print of Maximum Cardiovascular Rate between 2016 and 2018
+                                                       State = SC
+
+
+Year         Age_Group  Cardiovascular_Disease_Rate  Confidence_limit_Low  Confidence_limit_High
+----  ----------------  ---------------------------  --------------------  ---------------------
+2016  Ages 35-64 years                        223.2                 193.9                  250.8
+2017  Ages 35-64 years                        253.6                 223.3                  293.3
+2018  Ages 35-64 years                        197.4                 175.0                  220.1
+
+
+Original data from https://healthdata.gov/dataset/Cardiovascular-Disease-Death-Rates-Trends-and-Exce/au45-g5w7/about_data
+                               Print of Maximum Cardiovascular Rate between 2016 and 2018
+                                                       State = VA
+
+
+Year         Age_Group  Cardiovascular_Disease_Rate  Confidence_limit_Low  Confidence_limit_High
+----  ----------------  ---------------------------  --------------------  ---------------------
+2016  Ages 35-64 years                        162.6                 144.4                  184.2
+2017  Ages 35-64 years                        226.3                 193.5                  267.3
+2018  Ages 35-64 years                        282.0                 238.7                  322.3
+
+
+Original data from https://healthdata.gov/dataset/Cardiovascular-Disease-Death-Rates-Trends-and-Exce/au45-g5w7/about_data

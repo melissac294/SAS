@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cardiac_max_rates",
+  "source_file": "cardiac_max_rates.sas",
+  "source_blob_sha": "f27edc67f05f072bceb12f43f11639eb9992f2c7",
+  "source_commit": "1ada9221b271edb22b4c69a46d6157152befa98f",
+  "notes": "Upstream script reads a hardcoded local path (/home/u63568107/Data/csv/...) via FILENAME/INFILE pointing at the healthdata.gov county-level cardiovascular death-rate CSV. Substituted an inline DATALINES block with the same column shape (9 fabricated rows for NC/SC/VA, years 2016-2018, aggregate/public schema mirrors the repo's own Cardio_Data.csv sample) so the script runs standalone. DATA step, macro %run_max_val_states, PROC SORT/PRINT logic unchanged from the original."
+}

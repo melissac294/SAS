@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T13:05:00Z",
+  "_captured_run_id": "r_95676dbdbc904e09a016c85049d41d92",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote rates_healthdata_gov (14 rows, 20 columns).",
+    "NOTE: Wrote rates_healthdata_gov_NC_max (4 rows, 6 columns).",
+    "NOTE: Wrote rates_healthdata_gov_VA_max (6 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

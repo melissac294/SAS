@@ -1,0 +1,99 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA first
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 14 rows from DATALINES.
+NOTE: Wrote first (14 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rates_healthdata_gov
+
+
+NOTE: Read 14 rows from first.
+NOTE: Wrote rates_healthdata_gov (14 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rates_healthdata_gov_NC
+
+
+NOTE: Read 14 rows from rates_healthdata_gov.
+NOTE: Wrote rates_healthdata_gov_NC (4 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=rates_healthdata_gov_NC
+
+NOTE: Read 4 rows from rates_healthdata_gov_NC.
+NOTE: Wrote NC_sorted (4 rows, 20 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA rates_healthdata_gov_NC_max
+
+
+NOTE: Read 4 rows from NC_sorted.
+NOTE: Wrote rates_healthdata_gov_NC_max (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Print of Maximum Cardiovascular Rate between 2016 and 2018.
+NOTE: Option TITLE2 changed to State = NC.
+NOTE: Option FOOTNOTE changed to Original data from https://healthdata.gov/dataset/Cardiovascular-Disease-Death-Rates-Trends-and-Exce/au45-g5w7/about_data.
+NOTE: PROC PRINT data=rates_healthdata_gov_NC_max
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables
+NOTE: DATA rates_healthdata_gov_SC
+
+
+NOTE: Read 14 rows from rates_healthdata_gov.
+NOTE: Wrote rates_healthdata_gov_SC (4 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=rates_healthdata_gov_SC
+
+NOTE: Read 4 rows from rates_healthdata_gov_SC.
+NOTE: Wrote SC_sorted (4 rows, 20 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA rates_healthdata_gov_SC_max
+
+
+NOTE: Read 4 rows from SC_sorted.
+NOTE: Wrote rates_healthdata_gov_SC_max (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Print of Maximum Cardiovascular Rate between 2016 and 2018.
+NOTE: Option TITLE2 changed to State = SC.
+NOTE: Option FOOTNOTE changed to Original data from https://healthdata.gov/dataset/Cardiovascular-Disease-Death-Rates-Trends-and-Exce/au45-g5w7/about_data.
+NOTE: PROC PRINT data=rates_healthdata_gov_SC_max
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables
+NOTE: DATA rates_healthdata_gov_VA
+
+
+NOTE: Read 14 rows from rates_healthdata_gov.
+NOTE: Wrote rates_healthdata_gov_VA (6 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=rates_healthdata_gov_VA
+
+NOTE: Read 6 rows from rates_healthdata_gov_VA.
+NOTE: Wrote VA_sorted (6 rows, 20 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA rates_healthdata_gov_VA_max
+
+
+NOTE: Read 6 rows from VA_sorted.
+NOTE: Wrote rates_healthdata_gov_VA_max (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Print of Maximum Cardiovascular Rate between 2016 and 2018.
+NOTE: Option TITLE2 changed to State = VA.
+NOTE: Option FOOTNOTE changed to Original data from https://healthdata.gov/dataset/Cardiovascular-Disease-Death-Rates-Trends-and-Exce/au45-g5w7/about_data.
+NOTE: PROC PRINT data=rates_healthdata_gov_VA_max
+
+NOTE: PROC PRINT completed: 6 observations printed, 6 variables
