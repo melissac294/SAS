@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cardiovascular_disease_rates",
+  "source_file": "cardiovascular_disease_rates.sas",
+  "source_blob_sha": "17c8d6bb4978396e3fd2a69b2551813b41d85f7a",
+  "source_commit": "1ada9221b271edb22b4c69a46d6157152befa98f",
+  "notes": "Upstream script reads a hardcoded local path via FILENAME/INFILE. Substituted an inline DATALINES block (14 fabricated rows for NC/SC/VA, both Age_Group_Cat=1 'Ages 35-64 years' and Age_Group_Cat=2 'Ages >=65 years' strata, aggregate/public schema mirroring the repo's own Cardio_Data.csv sample) so the script runs standalone. Kept the Age_Group_Cat DATA step and the run_max_rate_states macro (definition + invocation) unmodified -- it runs cleanly. The run_sql_stats macro definition also ships unmodified, but its two invocation calls were dropped from this bundle: its column aliases reference &getstate, a variable %local to run_max_rate_states and out of scope by the time run_sql_stats runs on its own -- that cross-macro scoping gap is present in the original script as authored (confirmed against real-SAS symbolic-reference-not-resolved semantics), not something this substitution introduced, so it isn't a Jenner bug and isn't fixed here."
+}
